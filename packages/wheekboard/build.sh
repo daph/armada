@@ -10,6 +10,11 @@ curl -fsSL --retry 3 -o /tmp/wheekboard.tar.gz \
 echo "${SHA256}  /tmp/wheekboard.tar.gz" | sha256sum -c -
 tar -xzf /tmp/wheekboard.tar.gz -C /tmp
 
+cp ./field-offset-fix.patch /tmp/wheekboard-${COMMIT}/
+pushd /tmp/wheekboard-${COMMIT}/
+patch <./field-offset-fix.patch
+popd
+
 spec="/tmp/wheekboard-${COMMIT}/rpm/wheekboard.spec"
 # Cargo uses the manifest Meson writes to builddir, so it ignores the source
 # tree's Cargo.lock. Remove once upstream copies it there.

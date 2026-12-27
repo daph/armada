@@ -1,0 +1,11 @@
+--- Cargo.toml	2026-12-20 15:48:05.000000000 +0900
++++ Cargo.toml	2026-12-28 07:33:25.184859738 +0900
+@@ -36,7 +36,7 @@
+ zvariant = "2.10"
+ zvariant_derive = "2.10"
+ xkbcommon = { version = "0.8", features = ["wayland"] }
+-field-offset = "=0.3.6"
++field-offset = "=0.3.8"
+ 
+ [dependencies.cairo-rs]
+ version = "0.18"
